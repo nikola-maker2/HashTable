@@ -1,0 +1,5 @@
+﻿  HashTable.cpp
+C:\Users\ВАЛЕНТАЙН\source\repos\HashTable\HashTable\HashTable.h(57,17): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "HashTable.cpp")
+  
+  HashTable.vcxproj -> C:\Users\ВАЛЕНТАЙН\source\repos\HashTable\x64\Debug\HashTable.exe
